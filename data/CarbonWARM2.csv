@@ -1,0 +1,15 @@
+Material,Landfill,EfW,CL_separate,CL_mixed,OL_separate,OL_mixed,Compost_agricultural,Compost_horticultural
+Paper,1.16,-0.194,-0.147,-0.097,,,,
+Cardboard,1.16,-0.198,-0.071,-0.043,,,,
+Glass,0.004,0.023,-0.571,-0.443,0.003,0.009,,
+Steel,0.004,0.018,-1.234,-1.02,,,,
+Aluminium,0.004,0.023,-7.454,-5.92,,,,
+PET rigid,0.004,1.606,-0.918,-0.816,0.211,0.194,,
+HDPE rigid,0.004,2.288,-0.749,-0.669,0.211,0.195,,
+Rigid plastics average,0.004,1.729,-0.854,-0.589,0.211,0.154,,
+Film plastics average,0.004,1.527,-0.796,-0.549,0.211,0.154,,
+Wood,0.921,-0.318,,,-0.485,-0.482,,
+Textiles,0.492,0.428,,,-0.732,-0.728,,
+Kitchen waste,0.696,-0.059,,,,,0.006,-0.055
+Garden waste,0.642,-0.081,,,,,0.056,-0.045
+Electricals - all,0.004,0.45,,,-0.978,,,
