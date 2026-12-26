@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "Financing Circular Infrastructure under Fiscal Constraints: From Investment Viability to Capacity Deployment"
+authors:
+  - family-names: "Nieto-Cerezo"
+    given-names: "Oscar"
+version: 1.0.0
+type: software
+repository-code: "https://github.com/onieto33/financing-circular-infrastructure"
+keywords:
+  - circular economy
+  - system dynamics
+  - input-output analysis
+  - public financing
+  - municipal waste
+  - fiscal constraints
