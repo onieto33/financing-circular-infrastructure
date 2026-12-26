@@ -1,0 +1,7 @@
+numpy
+pandas
+matplotlib
+openpyxl
+IPython
+PyMuPDF
+notebook
